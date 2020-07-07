@@ -5,7 +5,7 @@ You gain more xp the better the ore is
 ***
 Level 25 skill - Extra 5% chance for unbreaking to not take durability
 
-Level 50 skill - Blocks next to lava have a red outline
+Level 50 skill (before 2.0) - Blocks next to lava have a red outline
 
 Level 50 skill (upcoming 2.0 ) - Night vision and haste 2 below y 40
 ***
