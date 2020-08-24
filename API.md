@@ -30,4 +30,4 @@ GainXPCallback.EVENT.register((player, type, newXP) -> {
 
 # Adding skills
 1. Create a class that implements IStatComponent
-2. Register (and save) component type with `public static final ComponentType<YourSkillComponent> SKILL_COMPONENT = registerSkill(new Identifier("modid:statid"), YourSkillComponent.class);`
+2. Register (and save) component type with `public static final ComponentType<YourSkillComponent> SKILL_COMPONENT = RPGStats.registerSkill(new Identifier("modid:statid"), YourSkillComponent.class);`
