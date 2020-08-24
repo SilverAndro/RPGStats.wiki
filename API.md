@@ -6,7 +6,7 @@
 * Set XP - `RPGStats.setComponentXP(type, provider, xp)`
 * Get Level - `RPGStats.getComponentLevel(type, provider)`
 * Set Level - `RPGStats.setComponentLevel(type, provider, level)`
-* Xp to reach level - `RPGStats.calculateXpNeededToReachLevel(level)`
+* Calculate XP to reach level - `RPGStats.calculateXpNeededToReachLevel(level)`
 
 # Events
 ### Level up
