@@ -9,3 +9,6 @@
 * [Farming](https://github.com/P03W/RPGStats/wiki/Farming)
 * [Magic](https://github.com/P03W/RPGStats/wiki/Magic)
 * [Mining](https://github.com/P03W/RPGStats/wiki/Mining)
+* [Fishing](https://github.com/P03W/RPGStats/wiki/Fishing)
+---
+* [API](https://github.com/P03W/RPGStats/wiki/API)
