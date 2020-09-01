@@ -18,15 +18,6 @@ LevelUpCallback.EVENT.register((player, type, newLevel) -> {
     System.out.println(newLevel);
 });
 `
-### Gain XP
-`
-GainXPCallback.EVENT.register((player, type, newXP) -> {
-    System.out.println("Gain XP Event");
-    System.out.println(player);
-    System.out.println(type);
-    System.out.println(newXP);
-});
-`
 
 # Adding skills
 1. Create a class that implements IStatComponent
