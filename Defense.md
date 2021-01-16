@@ -1,6 +1,6 @@
 # Defense
 
-The defense stat is based on blocking damage with your shield
+The defense stat is based on blocking damage with your shield or reducing it with armor or enchants
 
 You gain either floor(damage blocked/2.5) or 1, depending on which one is higher.
 ***
