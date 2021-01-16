@@ -1,7 +1,9 @@
 # Mining
 
 The mining stat is based on mining ores.
-You gain more xp the better the ore is
+You gain more xp the better the ore is (50% chance to gain xp or none at all)
+***
+Every level: +0.05 luck
 ***
 Level 25 skill - Extra 5% chance for unbreaking to not take durability
 
