@@ -2,7 +2,7 @@
 
 The defense stat is based on blocking damage with your shield or reducing it with armor or enchants
 
-You gain either floor(damage blocked/2.5) or 1, depending on which one is higher.
+When blocking damage with armor, if you reduce damage by at least 3, you receive `min(floor(log(blockedDamage^5)), 4)` XP
 ***
 Every level: +0.01 Knockback resistance
 
