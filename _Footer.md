@@ -1,1 +1,1 @@
-This wiki is still in progress!
+This wiki is not given the time it deserves, information may be slightly out of date, feel free to open an issue!
