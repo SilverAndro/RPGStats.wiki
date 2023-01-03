@@ -4,7 +4,7 @@
 <details><summary>Commands</summary>
 
 * [rpgstats](https://github.com/SilverAndro/RPGStats/wiki/rpgstats-command)
-* [rpglookup](https://github.com/SilverAndro/RPGStats/wiki/rpgstats-command)
+* [rpglookup](https://github.com/SilverAndro/RPGStats/wiki/rpglookup-command)
 </details>
 
 <details><summary>Default stats</summary>
