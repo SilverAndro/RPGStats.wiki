@@ -6,6 +6,7 @@ Lookups that require a stat ID:
 * `level` - returns the level of a stat
 * `xp` - returns the xp of a stat
 * `total_xp` - returns the total xp gained in a stat
+
 Lookups that work independently:
 * `highest_level` - returns the highest stat level a player has achieved
 * `lowest_level` - returns the lowest stat level a player has achieved
