@@ -3,7 +3,8 @@
 * [Stat xp table](https://github.com/P03W/RPGStats/wiki/Stat-xp-table)
 <details><summary>Commands</summary>
 
-* [rpgstats](https://github.com/SilverAndro/RPGStats/wiki/-rpgstats-command)
+* [rpgstats](https://github.com/SilverAndro/RPGStats/wiki/rpgstats-command)
+* [rpglookup](https://github.com/SilverAndro/RPGStats/wiki/rpgstats-command)
 </details>
 
 <details><summary>Default stats</summary>
