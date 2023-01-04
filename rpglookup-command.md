@@ -2,6 +2,8 @@
 
 `rpglookup` is a command for datapackers and other people interacting with the mod through the command interface. As such, it provides no feedback and only uses return values. The various arguments allow you to change what is being looked up or computed. Certain lookups will require a stat ID provided as well afterwards.
 
+This command requires permission level 2 or above.
+
 Lookups that require a stat ID:
 * `level` - returns the level of a stat
 * `xp` - returns the xp of a stat
