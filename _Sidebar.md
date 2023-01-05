@@ -4,6 +4,7 @@
 <details><summary>Commands</summary>
 
 * [rpgstats](https://github.com/SilverAndro/RPGStats/wiki/rpgstats-command)
+* [rpgcheat](https://github.com/SilverAndro/RPGStats/wiki/rpgcheat-command)
 * [rpglookup](https://github.com/SilverAndro/RPGStats/wiki/rpglookup-command)
 * [rpgdebug](https://github.com/SilverAndro/RPGStats/wiki/rpgdebug-command)
 </details>
