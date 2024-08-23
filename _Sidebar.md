@@ -13,7 +13,7 @@
 
 * [Melee](https://github.com/P03W/RPGStats/wiki/Melee)
 * [Ranged](https://github.com/P03W/RPGStats/wiki/Ranged)
-* [Defense](https://github.com/P03W/RPGStats/wiki/Defense)
+* [Defence](https://github.com/P03W/RPGStats/wiki/Defence)
 * [Farming](https://github.com/P03W/RPGStats/wiki/Farming)
 * [Magic](https://github.com/P03W/RPGStats/wiki/Magic)
 * [Mining](https://github.com/P03W/RPGStats/wiki/Mining)
